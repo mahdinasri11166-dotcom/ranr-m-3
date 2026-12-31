@@ -1,0 +1,7 @@
+{
+  "provider": "grok",
+  "model": "grok-2-latest",
+  "api_key": "",
+  "base_url": "https://api.x.ai/v1",
+  "note": "Set api_key locally or use env: OPENAI_API_KEY / XAI_API_KEY / DEEPSEEK_API_KEY / GEMINI_API_KEY"
+}

@@ -1,0 +1,6 @@
+{
+  "lab_mode": true,
+  "require_approval": true,
+  "whitelist_required": true,
+  "note": "ابزارهای تهاجمی فقط با تأیید و وایت‌لیست"
+}

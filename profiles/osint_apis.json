@@ -1,0 +1,8 @@
+{
+  "comment": "Optional API keys for richer OSINT (user-provided). Empty = free public sources only.",
+  "hunter_io": "",
+  "shodan": "",
+  "virustotal": "",
+  "securitytrails": "",
+  "github_token": ""
+}
