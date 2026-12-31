@@ -1,0 +1,6 @@
+{
+  "base_model": "local-gguf",
+  "out_name": "elf-specialist-lora",
+  "dataset_dir": "/home/workdir/artifacts/elf-full-win1011/ranr7-main/dataset",
+  "status": "prepared"
+}

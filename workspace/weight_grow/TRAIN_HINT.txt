@@ -1,0 +1,9 @@
+Elf Ranr — Weight growth / LoRA
+pairs: 138
+dataset: /home/workdir/artifacts/elf-full-win1011/ranr7-main/dataset/train_dataset.jsonl
+1) Install unsloth or use llama.cpp finetune on a GPU machine
+2) Train LoRA on train_dataset.jsonl
+3) Merge adapter into base and export GGUF
+4) Copy GGUF to models/ and load in Elf Ranr
+
+Until then: RAG + continuous_learn already use the collected knowledge.

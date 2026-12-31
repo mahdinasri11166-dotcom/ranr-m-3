@@ -1,0 +1,138 @@
+{"ts": "2026-11-30T06:35:26.209053+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-11-30T06:54:23.215197+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-11-30T07:40:50.514222+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-11-30T07:44:26.637675+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-11-30T10:24:15.884426+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-11-30T13:30:57.179788+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-11-30T13:31:02.608511+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-11-30T13:33:41.434249+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-11-30T13:37:31.592660+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-11-30T13:39:35.888073+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-11-30T13:49:12.817323+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-11-30T13:56:20.604728+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-11-30T13:58:17.173587+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-11-30T13:59:41.165590+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-16T06:26:59.574810+00:00", "event": "tool", "tool": "list_load_profiles", "args": "{}", "ok": true}
+{"ts": "2026-12-16T06:27:00.876103+00:00", "event": "tool", "tool": "list_agent_chains", "args": "{}", "ok": true}
+{"ts": "2026-12-16T06:27:06.970026+00:00", "event": "tool", "tool": "extended_security_status", "args": "{}", "ok": true}
+{"ts": "2026-12-16T06:27:08.538215+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-16T06:27:43.371257+00:00", "event": "tool", "tool": "monitor_summary", "args": "{}", "ok": false}
+{"ts": "2026-12-16T06:28:15.559068+00:00", "event": "tool", "tool": "monitor_system", "args": "{}", "ok": true}
+{"ts": "2026-12-16T06:28:17.044537+00:00", "event": "tool", "tool": "monitor_system", "args": "{}", "ok": true}
+{"ts": "2026-12-16T06:28:18.776037+00:00", "event": "tool", "tool": "monitor_system", "args": "{}", "ok": true}
+{"ts": "2026-12-16T06:30:10.897612+00:00", "event": "tool", "tool": "monitor_system", "args": "{}", "ok": true}
+{"ts": "2026-12-16T07:07:20.985726+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-16T07:07:51.563929+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-16T07:12:23.801699+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-16T07:13:08.659231+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-16T09:02:34.125197+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-16T09:07:37.465619+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-16T09:12:24.943851+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-16T09:15:08.124283+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-16T09:15:33.033156+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-16T09:18:41.201303+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-16T09:21:34.722170+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-17T04:56:52.327991+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-17T04:57:43.258370+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-17T04:58:30.342245+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-17T05:07:56.636338+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-17T05:08:32.087141+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-17T05:11:42.361024+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-17T05:42:36.963094+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-17T05:47:22.098343+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-17T05:47:36.719550+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-17T05:50:50.789360+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-17T05:56:58.515002+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T21:46:07.402185+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T21:49:58.193106+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T21:52:14.969848+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T21:52:52.221674+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T22:05:49.248060+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T22:09:49.496950+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T22:15:40.086327+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T22:20:17.080383+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T22:22:36.331144+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T22:28:37.503020+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T22:29:16.193604+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T22:35:01.030295+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T22:38:20.997278+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T22:40:59.741516+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T22:42:52.615833+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T22:45:18.113732+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-28T22:50:56.157227+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-29T06:40:54.859986+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-29T06:41:37.822494+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-29T06:44:26.574916+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-29T06:47:01.190112+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-29T06:48:58.122524+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-29T06:50:26.084894+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-29T06:51:57.885864+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-29T06:54:08.521672+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-29T06:56:28.767498+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-29T06:56:53.961075+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-29T06:59:47.857961+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-29T07:02:40.674576+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-29T07:03:42.502995+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T09:28:53.872360+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T09:34:15.509648+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T09:36:35.244162+00:00", "event": "tool", "tool": "osint_dns_all", "args": "{'domain': 'example.com'}", "ok": true}
+{"ts": "2026-12-30T09:36:36.770740+00:00", "event": "tool", "tool": "osint_whois", "args": "{'domain': 'example.com'}", "ok": true}
+{"ts": "2026-12-30T09:36:37.910514+00:00", "event": "tool", "tool": "osint_email_full", "args": "{'email': 'admin@example.com'}", "ok": true}
+{"ts": "2026-12-30T09:36:39.345637+00:00", "event": "tool", "tool": "osint_dossier", "args": "{'target': 'example.com'}", "ok": true}
+{"ts": "2026-12-30T09:36:40.548771+00:00", "event": "tool", "tool": "osint_dossier", "args": "{'target': 'admin@gmail.com'}", "ok": true}
+{"ts": "2026-12-30T09:36:50.659904+00:00", "event": "tool", "tool": "osint_email_full", "args": "{'email': 'x@y.com'}", "ok": true}
+{"ts": "2026-12-30T09:36:52.428909+00:00", "event": "tool", "tool": "osint_username_parallel", "args": "{'username': 'test'}", "ok": true}
+{"ts": "2026-12-30T09:36:53.566446+00:00", "event": "tool", "tool": "osint_dns_all", "args": "{'domain': 'example.com'}", "ok": true}
+{"ts": "2026-12-30T09:36:54.886068+00:00", "event": "tool", "tool": "osint_whois", "args": "{'domain': 'example.com'}", "ok": true}
+{"ts": "2026-12-30T09:39:06.328835+00:00", "event": "tool", "tool": "osint_email_full", "args": "{'email': 'admin@gmail.com'}", "ok": true}
+{"ts": "2026-12-30T09:39:12.049195+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T09:42:06.498786+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T09:51:19.445411+00:00", "event": "tool", "tool": "osint_dns_all", "args": "{'domain': 'example.com'}", "ok": true}
+{"ts": "2026-12-30T09:51:28.210326+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T09:59:08.915777+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:06:56.191540+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:10:36.104589+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:16:26.527535+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:16:34.074919+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T10:20:20.157864+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:20:27.762050+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T10:21:02.723547+00:00", "event": "tool", "tool": "__x__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T10:21:05.189996+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:21:11.386510+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T10:23:16.247160+00:00", "event": "tool", "tool": "list_dir", "args": "{'path': '.'}", "ok": true}
+{"ts": "2026-12-30T10:23:34.435974+00:00", "event": "tool", "tool": "list_dir", "args": "{'path': '.'}", "ok": true}
+{"ts": "2026-12-30T10:23:42.945430+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:23:50.265933+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T10:26:54.220011+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:27:03.188761+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T10:30:28.323583+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:30:38.145239+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T10:32:09.720629+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:32:19.116329+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T10:37:36.531114+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:37:45.605537+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T10:38:10.710689+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:38:16.604521+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T10:41:25.884402+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:41:35.547453+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T10:44:58.480433+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:45:07.730769+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T10:49:17.780715+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:49:27.556317+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T10:59:08.914874+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T10:59:19.303540+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T11:03:43.458077+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T11:03:52.172291+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T11:07:05.686274+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T11:07:14.312347+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T11:10:23.184306+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T11:10:33.333253+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T11:11:43.586498+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T11:11:52.283874+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T11:12:12.557441+00:00", "event": "tool", "tool": "list_dir", "args": "{'path': '.'}", "ok": true}
+{"ts": "2026-12-30T11:12:54.301883+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T11:13:00.295402+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T11:16:44.459700+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T11:16:54.217035+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}
+{"ts": "2026-12-30T11:21:19.721686+00:00", "event": "tool", "tool": "session_list", "args": "{}", "ok": true}
+{"ts": "2026-12-30T11:21:27.310506+00:00", "event": "tool", "tool": "__no_such_tool_xyz__", "args": "{}", "ok": false}

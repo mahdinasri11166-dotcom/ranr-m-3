@@ -1,0 +1,1 @@
+Elf Ranr can run from the install folder. Keep python\ scripts\ RUN_GUI.bat together.

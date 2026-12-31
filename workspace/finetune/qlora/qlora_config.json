@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "method": "qlora",
+  "pairs": 138,
+  "bnb_4bit_quant_type": "nf4",
+  "bnb_4bit_use_double_quant": true,
+  "bnb_4bit_compute_dtype": "bfloat16",
+  "load_in_4bit": true,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "alpha_meta": {
+    "ok": true,
+    "rank": 16,
+    "lora_alpha": 32,
+    "effective_scale": 2.0,
+    "strategy": "double",
+    "advice": "بازه پایدار و رایج؛ برای اکثر fine-tuneها مناسب است."
+  },
+  "lora_dropout": 0.05,
+  "learning_rate": 0.00015,
+  "num_epochs": 3,
+  "per_device_train_batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "max_seq_length": 1024,
+  "warmup_ratio": 0.03,
+  "weight_decay": 0.001,
+  "lr_scheduler_type": "cosine",
+  "optim": "paged_adamw_8bit",
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "use_gradient_checkpointing": true,
+  "notes": [
+    "QLoRA: وزن پایه 4-bit منجمد؛ فقط adapter آموزش می‌بیند",
+    "بعد از train: merge (اختیاری) → convert_hf_to_gguf → quantize",
+    "نیاز: NVIDIA GPU + CUDA + bitsandbytes + peft + transformers + trl"
+  ],
+  "base_model": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "dataset_snapshot": "/home/workdir/artifacts/elf-full-win1011/ranr7-main/workspace/finetune/qlora/dataset_20261230_111627.jsonl",
+  "out_name": "elf-specialist-lora"
+}

@@ -1,0 +1,17 @@
+{
+  "expertise": {
+    "test-topic": 1.0
+  },
+  "pairs_total": 138,
+  "last_grow": "2026-12-30T11:16:14.879931+00:00",
+  "last_lora": {
+    "ts": "2026-12-30T11:16:29.821820+00:00",
+    "pairs": 138,
+    "out_name": "elf-specialist-lora",
+    "base_model": ""
+  },
+  "enabled": true,
+  "specialist_tags": [
+    "test-topic"
+  ]
+}
